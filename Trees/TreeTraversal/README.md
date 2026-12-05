@@ -144,7 +144,7 @@ click **Terminal -> Run Build Task**
 
 #### 2.3 Debug the project in VS Code
 
-Open src/main.c, and click to add a breakpoint (say, line 8).
+Open src/main.cpp, and click to add a breakpoint (say, line 8).
 
 Then, click **Run -> Start Debugging**
 
@@ -257,7 +257,7 @@ TreeTraversal$ make view
 
 Here, **feh** is an image viewer available in [CSE VLAB](https://vlabgateway.cse.unsw.edu.au/).
 
-### When debugging this program in VS Code, you can set a breakpoint at line 8 in [src/main.c](./src/main.cpp) to observe the nodes on call stack.
+### When debugging this program in VS Code, you can set a breakpoint at line 8 in [src/main.cpp](./src/main.cpp) to observe the nodes on call stack.
 
 #### 3.2.1 Pre-order traversal
 
