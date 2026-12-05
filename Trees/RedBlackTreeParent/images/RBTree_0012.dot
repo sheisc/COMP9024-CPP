@@ -1,0 +1,15 @@
+digraph RBTree {
+"0x623951f19660" [color=grey] [style=filled] [label="70_H=3"] 
+"0x623951f19660" -> {"0x623951f19630"} [label="L"]
+"0x623951f19660" -> {"0x623951f196f0"} [label="R"]
+"0x623951f19630" [color=grey] [style=filled] [label="40_H=2"] 
+"0x623951f19630" -> {"0x623951f19370"} [label="L"]
+"0x623951f19630" -> {"0x623951f19690"} [label="R"]
+"0x623951f19370" [color=grey] [style=filled] [label="30_H=1"] 
+"0x623951f19690" [color=grey] [style=filled] [label="60_H=1"] 
+"0x623951f196f0" [color=grey] [style=filled] [label="90_H=2"] 
+"0x623951f196f0" -> {"0x623951f19720"} [label="L"]
+"0x623951f196f0" -> {"0x623951f196c0"} [label="R"]
+"0x623951f19720" [color=grey] [style=filled] [label="80_H=1"] 
+"0x623951f196c0" [color=grey] [style=filled] [label="100_H=1"] 
+}

@@ -1,0 +1,7 @@
+digraph RBTree {
+"0x623951f18330" [color=grey] [style=filled] [label="50_H=1"] 
+"0x623951f18330" -> {"0x623951f19370"} [label="L"]
+"0x623951f18330" -> {"0x1"} [label="R"] [style=invis]
+"0x1" [style=invis]
+"0x623951f19370" [color=orangered] [style=filled] [label="20_H=0"] 
+}
