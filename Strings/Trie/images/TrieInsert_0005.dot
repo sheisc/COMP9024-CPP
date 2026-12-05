@@ -1,0 +1,27 @@
+digraph TrieInsert {
+"0x59f241dc98f0" [label=" "] 
+"0x59f241dca650" [label="a"] 
+"0x59f241dc98f0" -> {"0x59f241dca650"}
+"0x59f241dca8e0" [label="p"] 
+"0x59f241dca650" -> {"0x59f241dca8e0"}
+"0x59f241dcb350" [label="e"] [color=red]
+"0x59f241dca8e0" -> {"0x59f241dcb350"}
+"0x59f241dcb610" [label="s"] [color=red]
+"0x59f241dcb350" -> {"0x59f241dcb610"}
+"0x59f241dcab70" [label="p"] 
+"0x59f241dca8e0" -> {"0x59f241dcab70"}
+"0x59f241dcae00" [label="l"] 
+"0x59f241dcab70" -> {"0x59f241dcae00"}
+"0x59f241dcb090" [label="y"] [color=red]
+"0x59f241dcae00" -> {"0x59f241dcb090"}
+"0x59f241dc9b80" [label="e"] 
+"0x59f241dc98f0" -> {"0x59f241dc9b80"}
+"0x59f241dc9e10" [label="a"] 
+"0x59f241dc9b80" -> {"0x59f241dc9e10"}
+"0x59f241dca0a0" [label="r"] [color=red]
+"0x59f241dc9e10" -> {"0x59f241dca0a0"}
+"0x59f241dcb8d0" [label="t"] 
+"0x59f241dca0a0" -> {"0x59f241dcb8d0"}
+"0x59f241dcbb60" [label="h"] [color=red]
+"0x59f241dcb8d0" -> {"0x59f241dcbb60"}
+}

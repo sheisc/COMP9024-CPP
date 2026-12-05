@@ -1,0 +1,9 @@
+digraph TrieInsert {
+"0x59f241dc98f0" [label=" "] 
+"0x59f241dc9b80" [label="e"] 
+"0x59f241dc98f0" -> {"0x59f241dc9b80"}
+"0x59f241dc9e10" [label="a"] 
+"0x59f241dc9b80" -> {"0x59f241dc9e10"}
+"0x59f241dca0a0" [label="r"] [color=red]
+"0x59f241dc9e10" -> {"0x59f241dca0a0"}
+}

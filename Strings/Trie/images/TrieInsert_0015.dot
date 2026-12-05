@@ -1,0 +1,17 @@
+digraph TrieInsert {
+"0x59f241dca0a0" [label=" "] 
+"0x59f241dccba0" [label="0"] [color=red]
+"0x59f241dca0a0" -> {"0x59f241dccba0"}
+"0x59f241dcc0b0" [label="0"] 
+"0x59f241dccba0" -> {"0x59f241dcc0b0"}
+"0x59f241dcb350" [label="0"] [color=red]
+"0x59f241dcc0b0" -> {"0x59f241dcb350"}
+"0x59f241dcc910" [label="1"] [color=red]
+"0x59f241dca0a0" -> {"0x59f241dcc910"}
+"0x59f241dcb8d0" [label="1"] 
+"0x59f241dcc910" -> {"0x59f241dcb8d0"}
+"0x59f241dcbb60" [label="1"] 
+"0x59f241dcb8d0" -> {"0x59f241dcbb60"}
+"0x59f241dcbe20" [label="1"] [color=red]
+"0x59f241dcbb60" -> {"0x59f241dcbe20"}
+}
