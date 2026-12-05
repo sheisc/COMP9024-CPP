@@ -1,4 +1,4 @@
-# COMP9024-C++
+# COMP9024-CPP
 
 > This is a C++17 port of the COMP9024 C programs. Every directory that has a Makefile in the original
 > repository has a matching C++ project at the same path here. Build and run with `make && ./main`.
@@ -74,63 +74,63 @@ An algorithm is a step-by-step process for solving a problem within a finite amo
 <a href="https://sheisc.github.io/slides/COMP9024/24T3/week01/slides.html" target="_blank">Introduction</a>
 
 
-[COMP9024-C++/C/HelloWorld](./C/HelloWorld/README.md)
+[COMP9024-CPP/C/HelloWorld](./C/HelloWorld/README.md)
 
-[COMP9024-C++/Sorting/BubbleSort](./Sorting/BubbleSort/README.md)
+[COMP9024-CPP/Sorting/BubbleSort](./Sorting/BubbleSort/README.md)
 
 
 ## Week 02 - 10
 
-[COMP9024-C++/Stacks/Recursion](./Stacks/Recursion/README.md)
+[COMP9024-CPP/Stacks/Recursion](./Stacks/Recursion/README.md)
 
-[COMP9024-C++/Stacks/Stack_LL](./Stacks/Stack_LL/README.md)
+[COMP9024-CPP/Stacks/Stack_LL](./Stacks/Stack_LL/README.md)
 
-[COMP9024-C++/Queues/Queue_LL](./Queues/Queue_LL/README.md)
+[COMP9024-CPP/Queues/Queue_LL](./Queues/Queue_LL/README.md)
 
-[COMP9024-C++/C/AccessMemory](./C/AccessMemory/README.md)
+[COMP9024-CPP/C/AccessMemory](./C/AccessMemory/README.md)
 
-[COMP9024-C++/C/HowToMake](./C/HowToMake/README.md)
+[COMP9024-CPP/C/HowToMake](./C/HowToMake/README.md)
 
-[COMP9024-C++/Trees/BiTree](./Trees/BiTree/README.md)
+[COMP9024-CPP/Trees/BiTree](./Trees/BiTree/README.md)
 
-[COMP9024-C++/Trees/Str2Ast](./Trees/Str2Ast/README.md)
+[COMP9024-CPP/Trees/Str2Ast](./Trees/Str2Ast/README.md)
 
-[COMP9024-C++/Complexity/Counting](./Complexity/Counting/README.md)
+[COMP9024-CPP/Complexity/Counting](./Complexity/Counting/README.md)
 
-[COMP9024-C++/Graphs/Dot2Png](./Graphs/Dot2Png/README.md)
+[COMP9024-CPP/Graphs/Dot2Png](./Graphs/Dot2Png/README.md)
 
-[COMP9024-C++/Graphs/DirectedGraph](./Graphs/DirectedGraph/README.md)
+[COMP9024-CPP/Graphs/DirectedGraph](./Graphs/DirectedGraph/README.md)
 
-[COMP9024-C++/Graphs/UndirectedGraph](./Graphs/UndirectedGraph/README.md)
+[COMP9024-CPP/Graphs/UndirectedGraph](./Graphs/UndirectedGraph/README.md)
 
-[COMP9024-C++/Graphs/DepthFirstSearch](./Graphs/DepthFirstSearch/README.md)
+[COMP9024-CPP/Graphs/DepthFirstSearch](./Graphs/DepthFirstSearch/README.md)
 
-[COMP9024-C++/Graphs/Dijkstra](./Graphs/Dijkstra/README.md)
+[COMP9024-CPP/Graphs/Dijkstra](./Graphs/Dijkstra/README.md)
 
-[COMP9024-C++/Graphs/BreadthFirstSearch](./Graphs/BreadthFirstSearch/README.md)
+[COMP9024-CPP/Graphs/BreadthFirstSearch](./Graphs/BreadthFirstSearch/README.md)
 
-[COMP9024-C++/Graphs/CycleDetection](./Graphs/CycleDetection/README.md)
+[COMP9024-CPP/Graphs/CycleDetection](./Graphs/CycleDetection/README.md)
 
-[COMP9024-C++/LargeAssignment](./LargeAssignment/README.md)
+[COMP9024-CPP/LargeAssignment](./LargeAssignment/README.md)
 
-[COMP9024-C++/HeapAllocator](./HeapAllocator/README.md)
+[COMP9024-CPP/HeapAllocator](./HeapAllocator/README.md)
 
-[COMP9024-C++/Trees/Tree2Dot](./Trees/Tree2Dot/README.md)
+[COMP9024-CPP/Trees/Tree2Dot](./Trees/Tree2Dot/README.md)
 
-[COMP9024-C++/Trees/TreeTraversal](./Trees/TreeTraversal/README.md)
+[COMP9024-CPP/Trees/TreeTraversal](./Trees/TreeTraversal/README.md)
 
-[COMP9024-C++/Trees/BinarySearchTree](./Trees/BinarySearchTree/README.md)
+[COMP9024-CPP/Trees/BinarySearchTree](./Trees/BinarySearchTree/README.md)
 
-[COMP9024-C++/Trees/SelfBalancingBST](./Trees/SelfBalancingBST/README.md)
+[COMP9024-CPP/Trees/SelfBalancingBST](./Trees/SelfBalancingBST/README.md)
 
-[COMP9024-C++/Strings/HashMap](./Strings/HashMap/README.md)
+[COMP9024-CPP/Strings/HashMap](./Strings/HashMap/README.md)
 
-[COMP9024-C++/Strings/Trie](./Strings/Trie/README.md)
+[COMP9024-CPP/Strings/Trie](./Strings/Trie/README.md)
 
-[COMP9024-C++/Strings/FormatString](./Strings/FormatString/README.md)
+[COMP9024-CPP/Strings/FormatString](./Strings/FormatString/README.md)
 
-[COMP9024-C++/Randomised/Maze](./Randomised/Maze/README.md)
+[COMP9024-CPP/Randomised/Maze](./Randomised/Maze/README.md)
 
-[COMP9024-C++/Randomised/TopologicalSort](./Randomised/TopologicalSort/README.md)
+[COMP9024-CPP/Randomised/TopologicalSort](./Randomised/TopologicalSort/README.md)
 
 
