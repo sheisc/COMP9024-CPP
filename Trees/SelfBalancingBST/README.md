@@ -266,7 +266,7 @@ click **Terminal -> Run Build Task**
 
 #### 2.3 Debug the project in VS Code
 
-Open src/main.c, and click to add a breakpoint (say, line 45).
+Open src/main.cpp, and click to add a breakpoint (say, line 45).
 
 Then, click **Run -> Start Debugging**
 
