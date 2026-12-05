@@ -301,7 +301,7 @@ static void RBTreeFixDoubleBlack(RBTree *pRBTree, RBTreeNode *pNode) {
             Since pNode is black and sibling is red, we have the following constraints.
 
             1 sibling must have two black nephews (not nullptr)
-            2 parent is NodeColor::BLACK
+            2 parent is BLACK
          */
         assert(parent->color == NodeColor::BLACK);        
         assert(sibling->left && sibling->left->color == NodeColor::BLACK);
@@ -466,7 +466,7 @@ static void RBTreeDeleteNode(RBTree *pRBTree, RBTreeNode *pNode) {
             According to the red-black tree's properties, it means that
             
             1 pNode's color must be black.
-            2 Its child's color must be NodeColor::RED when pNode has only one child.
+            2 Its child's color must be RED when pNode has only one child.
             3 There are only two nodes in the subtree pointed to by pNode.
          */
         pReplacement = pNode->left ? pNode->left : pNode->right;
@@ -591,7 +591,7 @@ long RBTreeBlackHeight(RBTreeNode *pNode) {
 
 static bool CheckRBTree(RBTreeNode *pNode) {
     if (pNode) {
-        // Property 2: a node is either NodeColor::BLACK or NodeColor::RED
+        // Property 2: a node is either BLACK or RED
         if (pNode->color != NodeColor::BLACK && pNode->color != NodeColor::RED) {
             return false;
         }
