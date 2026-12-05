@@ -1,0 +1,7 @@
+digraph HeapSort {
+"0x631c95e402b0" [label="[0]=30"] [color=red] 
+"0x631c95e402b0" -> {"0x631c95e402b8"} [label="L"]
+"0x631c95e402b0" -> {"0x631c95e402c0"} [label="R"]
+"0x631c95e402b8" [label="[1]=10"] 
+"0x631c95e402c0" [label="[2]=20"] 
+}

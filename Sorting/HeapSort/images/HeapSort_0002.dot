@@ -1,0 +1,13 @@
+digraph HeapSort {
+"0x631c95e402b0" [label="[0]=30"] 
+"0x631c95e402b0" -> {"0x631c95e402b8"} [label="L"]
+"0x631c95e402b0" -> {"0x631c95e402c0"} [label="R"]
+"0x631c95e402b8" [label="[1]=50"] 
+"0x631c95e402b8" -> {"0x631c95e402c8"} [label="L"]
+"0x631c95e402b8" -> {"0x631c95e402d0"} [label="R"]
+"0x631c95e402c0" [label="[2]=40"] [color=red] 
+"0x631c95e402c0" -> {"0x631c95e402d8"} [label="L"]
+"0x631c95e402c8" [label="[3]=10"] 
+"0x631c95e402d0" [label="[4]=60"] 
+"0x631c95e402d8" [label="[5]=20"] 
+}
