@@ -1,0 +1,16 @@
+digraph CircularQueue {
+rankdir="LR";
+"0xfffffffffffffff8" [label="size=4, n=2"]  
+"0xfffffffffffffff8" -> "0x6122bf6312f0" [style=invis] 
+"0x6122bf6312f0" -> "0x6122bf6312f8" 
+"0x6122bf6312f0" [label="10"] [shape=box] 
+"0xfffffffffffffff0" -> {"0x6122bf6312f0"}  [color=orange]
+"0xfffffffffffffff0" [label="head=0"] [shape=hexagon]
+"0x6122bf6312f8" -> "0x6122bf631300" 
+"0x6122bf6312f8" [label="20"] [shape=box] 
+"0x6122bf631300" -> "0x6122bf631308" 
+"0x6122bf631300" [label=" "] [color=grey] [shape=box] [style=filled] 
+"0xffffffffffffffe8" -> {"0x6122bf631300"}  [color=blue]
+"0xffffffffffffffe8" [label="tail=2"] [shape=hexagon]
+"0x6122bf631308" [label=" "] [color=grey] [shape=box] [style=filled] 
+}
