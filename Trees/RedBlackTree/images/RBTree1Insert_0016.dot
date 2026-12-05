@@ -1,0 +1,15 @@
+digraph RBTree {
+"0x56f2b9b4e380" -> {"0x56f2b9b4f640"} [label="L"]
+"0x56f2b9b4e380" -> {"0x56f2b9b4f700"}  [label="R"]
+"0x56f2b9b4f700" -> {"0x56f2b9b4f670"} [label="L"]
+"0x56f2b9b4f700" -> {"0x56f2b9b4e350"}  [label="R"]
+"0x56f2b9b4e380" [label="20"] [color=grey] [style=filled] [shape=box]
+"0x56f2b9b4f640" [label="10"] [color=grey] [style=filled] 
+"0x56f2b9b4f700" [label="40"] [color=grey] [style=filled] 
+"0x56f2b9b4f670" [label="30"] [color=orangered] [style=filled] 
+"0x56f2b9b4e350" [label="50"] [color=orangered] [style=filled] [shape=box]
+
+label="
+
+After fixing the red-red violation at the grandchild of: node 50"
+}

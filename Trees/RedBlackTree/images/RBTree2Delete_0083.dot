@@ -1,0 +1,12 @@
+digraph RBTree {
+"0x56f2b9b4f9c0" -> {"0x56f2b9b4fad0"} [label="L"]
+"0x56f2b9b4f9c0" -> {"0x1"}  [label="R"] [style=invis]
+"0x1" [style=invis]
+"0x56f2b9b4f9c0" [label="90"] [color=grey] [style=filled] [shape=box]
+"0x56f2b9b4fad0" [label="80"] [color=grey] [style=filled] 
+
+label="
+
+black left sibling + two black nephews + black parent:
+after coloring, propagate the double black upwards from the right child of: node 90"
+}
