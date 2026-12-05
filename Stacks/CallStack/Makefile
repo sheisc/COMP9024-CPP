@@ -34,12 +34,12 @@ CXX = g++
 #CXXFLAGS = -m32 -g -no-pie --save-temps -I $(PROJ_ROOT_PATH)/src
 #CXXFLAGS = -g -no-pie --save-temps -I $(PROJ_ROOT_PATH)/src 
 #CXXFLAGS = -no-pie --save-temps -fno-asynchronous-unwind-tables -I $(PROJ_ROOT_PATH)/src 
-# NOTE (C++ port): the C version builds with "-D ON_A_32_BIT_SYSTEM -m32" by default.
-# 32-bit builds need the multilib packages (g++-multilib), which are often not installed,
-# so the default here is a 64-bit build. For the 32-bit build (OurPrintf32_V3), use:
-#   make clean && make m32
-CXXFLAGS = -std=c++17 -g -Wall -I $(PROJ_ROOT_PATH)/src 
-CXXFLAGS_32 = -std=c++17 -g -Wall -D ON_A_32_BIT_SYSTEM -m32 -I $(PROJ_ROOT_PATH)/src 
+# Like the C version, the default is a 32-bit build ("-D ON_A_32_BIT_SYSTEM -m32"),
+# which needs the multilib packages (g++-multilib). Without them, build 64-bit
+# (OurPrintf32_V3 is then left out) with:
+#   make clean && make m64
+CXXFLAGS = -std=c++17 -g -Wall -D ON_A_32_BIT_SYSTEM -m32 -I $(PROJ_ROOT_PATH)/src 
+CXXFLAGS_64 = -std=c++17 -g -Wall -I $(PROJ_ROOT_PATH)/src 
 
 # create a directory  
 $(shell mkdir -p $(BUILD_DIR))
@@ -59,9 +59,9 @@ $(BUILD_DIR)/%.o: src/%.cpp $(H_SRC_FILES)
 	@mkdir -p $(shell dirname $@)
 	${CXX} ${CXXFLAGS} -c $< -o $@
 
-# 32-bit build (requires g++-multilib)
-m32:
-	make $(TARGET_EXE) CXXFLAGS="$(CXXFLAGS_32)"
+# 64-bit build (when g++-multilib is not installed)
+m64:
+	make $(TARGET_EXE) CXXFLAGS="$(CXXFLAGS_64)"
 
 # clean all the files generated	
 clean:

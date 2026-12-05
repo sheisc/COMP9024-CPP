@@ -1,6 +1,6 @@
 # The call stack of variadic functions in C
 
-> **C++ port.** This is the C++17 port of the original C project (sources in src/*.cpp and src/*.hpp, built with g++ -std=c++17). Build and run with `make && ./main`; `make clean` removes the build output. Code listings, file names and line numbers quoted below refer to the original C version; the C++ code keeps the same function names and structure. The C Makefile builds a 32-bit binary by default (`-m32 -D ON_A_32_BIT_SYSTEM`); since 32-bit toolchains (g++-multilib) are often not installed, the C++ Makefile builds 64-bit by default and `make clean && make m32` builds the 32-bit version with OurPrintf32_V3(). Where this README says `make CFLAGS="..."`, use `make CXXFLAGS="-std=c++17 ..."`.
+> **C++ port.** This is the C++17 port of the original C project (sources in src/*.cpp and src/*.hpp, built with g++ -std=c++17). Build and run with `make && ./main`; `make clean` removes the build output. Code listings, file names and line numbers quoted below refer to the original C version; the C++ code keeps the same function names and structure. Like the C Makefile, the C++ Makefile builds a 32-bit binary by default (`-m32 -D ON_A_32_BIT_SYSTEM`), which needs g++-multilib; without it, `make clean && make m64` builds a 64-bit version without OurPrintf32_V3(). Where this README says `make CFLAGS="..."`, use `make CXXFLAGS="-std=c++17 ..."`.
 
 ``` sh
 /*******************************************************************
